@@ -1,16 +1,15 @@
-## Hi there 👋
+# Salut, moi c'est Raphaël 👋
 
-<!--
-**Raphael63270/Raphael63270** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant ingénieur en **génie mécanique** à l'**UTC** (Université de Technologie de Compiègne).
 
-Here are some ideas to get you started:
+Ce GitHub me sert de **portfolio** : j'y documente mes projets de conception mécanique, de la CAO au prototype.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Projets
+
+| Projet | Description | Statut |
+|---|---|---|
+| [Pince mécanique](https://github.com/Raphael63270/pince-mecanique) | Conception et réalisation d'une pince | 🚧 Documentation en cours |
+
+## 📫 Me contacter
+
+N'hésitez pas à me contacter via GitHub.
