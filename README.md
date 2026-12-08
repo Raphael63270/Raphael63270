@@ -1,15 +1,16 @@
-# Salut, moi c'est Raphaël 👋
+## Raphaël Lesueur
 
-🎓 Étudiant ingénieur en **génie mécanique** à l'**UTC** (Université de Technologie de Compiègne).
+Mechanical Engineering student at **Université de Technologie de Compiègne (UTC)**, France.
+I design and build mechanical systems, from first sketches and CAD to working prototypes.
 
-Ce GitHub me sert de **portfolio** : j'y documente mes projets de conception mécanique, de la CAO au prototype.
+**Focus areas:** mechanical design · CAD · prototyping · mechanisms
 
-## 🛠️ Projets
+### Selected projects
 
-| Projet | Description | Statut |
+| Project | Summary | Status |
 |---|---|---|
-| [Pince mécanique](https://github.com/Raphael63270/pince-mecanique) | Conception et réalisation d'une pince | 🚧 Documentation en cours |
+| [Mechanical Gripper](https://github.com/Raphael63270/mechanical-gripper) | Design and build of a mechanical gripper: CAD, sizing, fabrication and testing | Documentation in progress |
 
-## 📫 Me contacter
+### Contact
 
-N'hésitez pas à me contacter via GitHub.
+Feel free to reach out through GitHub.
