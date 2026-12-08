@@ -5,12 +5,17 @@ I design and build mechanical systems, from first sketches and CAD to working pr
 
 **Focus areas:** mechanical design · CAD · prototyping · mechanisms
 
+### Tools
+
+**CAD:** 3DEXPERIENCE · CATIA V5 · SolidWorks · Creo  
+**Scientific computing:** Scilab
+
 ### Selected projects
 
-| Project | Summary | Status |
-|---|---|---|
-| [Mechanical Gripper](https://github.com/Raphael63270/mechanical-gripper) | Design and build of a mechanical gripper: CAD, sizing, fabrication and testing | Documentation in progress |
+| Project | Summary | Tools | Status |
+|---|---|---|---|
+| [Mechanical Gripper](https://github.com/Raphael63270/mechanical-gripper) | Design and build of a mechanical gripper: CAD, sizing, fabrication and testing | 3DEXPERIENCE | Documentation in progress |
 
 ### Contact
 
-Feel free to reach out through GitHub.
+[LinkedIn](https://www.linkedin.com/in/raphael-lesueur/)
